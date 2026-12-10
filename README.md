@@ -15,6 +15,28 @@ I build data platforms, semantic models and forecasting solutions that replace m
 
 ---
 
+## ⚡ At a Glance
+
+| 🏢 Current role | 🧰 Core stack | 🎯 Open to |
+|---|---|---|
+| Analyst (Data Analyst & Engineer) at **The Aga Khan University** | Microsoft Fabric · Power BI · PySpark · SQL · Python | Data Engineer · Analytics Engineer · Data Analyst roles |
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL%20%2F%20T--SQL-4479A1?logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?logo=microsoft&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7)
+![Qlik](https://img.shields.io/badge/Qlik%20Cloud-009848?logo=qlik&logoColor=white)
+
+---
+
 ## 💼 Experience
 
 **Analyst, Data Analyst & Engineer · The Aga Khan University** · *Apr 2025 – Present · Karachi*
@@ -68,6 +90,11 @@ I build data platforms, semantic models and forecasting solutions that replace m
 ---
 
 ## 🏆 Certifications
+
+![DP-700](https://img.shields.io/badge/DP--700-Fabric%20Data%20Engineer-0078D4?logo=microsoft&logoColor=white)
+![DP-600](https://img.shields.io/badge/DP--600-Fabric%20Analytics%20Engineer-0078D4?logo=microsoft&logoColor=white)
+![PL-300](https://img.shields.io/badge/PL--300-Power%20BI%20Data%20Analyst-F2C811?logo=powerbi&logoColor=black)
+![GCP PDE](https://img.shields.io/badge/Google%20Cloud-Professional%20Data%20Engineer-4285F4?logo=googlecloud&logoColor=white)
 
 * [Microsoft Certified: Fabric Data Engineer Associate (DP-700)](https://learn.microsoft.com/en-us/users/aamirali-9106/credentials/e2571ed6e08509a2), Aug 2025
 * [Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)](https://learn.microsoft.com/en-us/users/aamirali-9106/credentials/330a5b99e80d0d6c), Jun 2025
