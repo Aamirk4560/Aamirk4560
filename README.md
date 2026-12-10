@@ -1,221 +1,99 @@
 # Hi, I'm Aamir Ali 👋
 
-### Data Analyst | Data Engineer | Aspiring Data Scientist
+### Data Analyst & Data Engineer · Microsoft Fabric · Power BI · PySpark · SQL · Machine Learning
 
-I’m a Data professional with a background in **Data Science**, focused on building data-driven solutions across analytics, data engineering, business intelligence, and machine learning.
+I build data platforms, semantic models and forecasting solutions that replace manual reporting with automated, trustworthy analytics. I have **2.5+ years of experience** in healthcare and agriculture, and I currently work at **The Aga Khan University (AKU)**, where I deliver Fabric lakehouses, executive Power BI dashboards and ML forecasting on hospital data.
 
-I work with **Python, SQL, Power BI, Microsoft Fabric, PySpark, and Machine Learning** to transform raw data into reliable pipelines, actionable insights, and predictive solutions.
+* 🏅 Microsoft Certified **Fabric Data Engineer (DP-700)**, **Fabric Analytics Engineer (DP-600)** and **Power BI Data Analyst (PL-300)**, plus **Google Cloud Professional Data Engineer**
+* 🎓 **MS in Data Science**, NED University (CGPA 3.87/4.00)
+* 📄 Peer-reviewed publication on **energy-efficient machine learning** (MDPI *Information*, 2026)
 
----
-
-## 🔎 What I Do
-
-* 📊 Build data analytics and business intelligence solutions
-* ⚙️ Develop ETL/ELT pipelines and data platforms
-* 🧠 Develop and evaluate machine learning models
-* 📈 Create interactive dashboards and analytical reports
-* 🔄 Transform and integrate data using Python, SQL, and PySpark
-* ☁️ Work with modern cloud data platforms
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aamir%20Ali-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aamir-ali-4275a21a3/)
+[![Email](https://img.shields.io/badge/Email-aamirali.bali%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:aamirali.bali@gmail.com)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-aamirk4560-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/aamirk4560)
+[![Publication](https://img.shields.io/badge/DOI-10.3390%2Finfo17070652-4B8BBE)](https://doi.org/10.3390/info17070652)
 
 ---
 
-## 🛠️ Tech Stack
+## 💼 Experience
 
-### 💻 Programming & Data
+**Analyst, Data Analyst & Engineer · The Aga Khan University** · *Apr 2025 – Present · Karachi*
 
-* Python
-* SQL
-* Pandas
-* NumPy
-* PySpark
+* Replaced manual supply chain reporting with an automated **Microsoft Fabric** solution: ETL pipelines, a Bronze/Silver/Gold lakehouse, a dimensional model and Power BI reports, with **daily incremental loads**.
+* Built the **CEO Daily Pulse**, an executive dashboard that consolidates **four source systems** into a daily view of hospital operations and patient experience.
+* Designed star-schema **semantic models** and DAX (including calculation groups), and a **composite model** combining Direct Lake data with a live on-premises PII model, secured with **row-level security**.
+* Configured a **Fabric Data Agent** so supply chain users can query curated data in natural language.
+* Build **SSRS/RDL** reports in T-SQL on the MEDITECH EHR Data Repository ahead of the 2027 go-live.
+* Built **XGBoost** demand forecasting and price anomaly detection, and **Prophet** forecasting for radiology volumes.
 
-### 📊 Analytics & Business Intelligence
+**Junior Data Scientist · Poulta, Inc.** · *Apr 2024 – Apr 2025 · Karachi*
 
-* Power BI
-* DAX
-* Microsoft Excel
-
-### ⚙️ Data Engineering
-
-* Microsoft Fabric
-* Lakehouse
-* Data Warehouse
-* ETL / ELT
-* Data Pipelines
-* Delta Lake
-
-### 🤖 Data Science & Machine Learning
-
-* Scikit-learn
-* PyTorch
-* Prophet
-* Machine Learning
-* Time Series Forecasting
-
-### ☁️ Cloud & Tools
-
-* Microsoft Azure
-* Google Cloud
-* Git
-* GitHub
-* VS Code
+* Built a dimensional data warehouse and **Qlik Cloud** dashboards that track KPIs across the poultry production lifecycle, used by sales teams to win proof-of-concept engagements.
+* Contributed to a global farm monitoring system and analysed operational and environmental data to find performance gaps.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏗️ End-to-End Data Engineering & Analytics Platform
+| Project | What it shows | Stack |
+|---|---|---|
+| 🏗️ [**Procurement Data Engineering & Analytics Platform**](https://github.com/Aamirk4560/Procurement-Data-Engineering-Analytics) | End-to-end medallion lakehouse, star-schema warehouse, data quality checks, incremental loads, RLS, DAX KPIs and automated notifications | Fabric · PySpark · SQL · Power BI · DAX |
+| 🩺 [**Diabetes Disease Prediction**](https://github.com/Aamirk4560/Diabetes_Disease_Prediction_ML_Project) | EDA, IQR outlier removal and a comparison of KNN, Naive Bayes, Decision Tree and Random Forest on sensitivity, specificity and precision | Python · scikit-learn · Pandas |
+| 📊 [**Customer Segmentation (K-Means)**](https://github.com/Aamirk4560/Data-Analysis) | Cleaning, feature engineering, outlier handling and clustering of marketing campaign customers | Python · Pandas · Seaborn · scikit-learn |
+| 🔌 [**Zoom API Automation**](https://github.com/Aamirk4560/Zoom_API_endpoints) | OAuth 2.0 flow and REST calls to create and delete meetings | Python · Flask · REST API |
 
-**Microsoft Fabric | PySpark | SQL | Power BI**
+### Professional work (code is confidential; summaries only)
 
-An end-to-end data platform demonstrating modern data engineering and analytics practices, including data ingestion, transformation, data warehousing, data quality, security, reporting, and automation.
-
-**Key concepts:**
-
-* Medallion architecture
-* Bronze / Silver / Gold data layers
-* ETL / ELT pipelines
-* PySpark transformations
-* SQL data warehousing
-* Power BI semantic models and reporting
-* Row-level security
-* Data quality and process monitoring
-* Automated reporting and notifications
-
-> A sanitized portfolio implementation is provided to demonstrate the architecture and technical approach without exposing confidential organizational data.
+* **Pharmacy Procurement Intelligence:** a two-stage **XGBoost** demand forecast (WAPE 26.8%) that projects stock positions for **7,174 items**, plus price anomaly detection that flagged **2,505 high-risk transactions** out of 57,850 (about PKR 245M of exposure).
+* **Radiology Procedure Forecasting:** **Prophet** models by modality with weekday and public-holiday effects, reaching about 90% accuracy, with a Power BI actual-vs-forecast dashboard.
+* **AKU CEO Daily Pulse:** a Fabric platform that lands on-premises, Oracle, Excel and OneDrive data into Delta tables with processing logs, feeding executive and departmental dashboards.
+* **Consumer Complaints ETL (Karachi AI):** **Apache Airflow** DAGs that ingest CFPB API data into SQL Server, with Power BI reporting.
 
 ---
 
-### 🔮 Radiology Forecasting
+## 🛠️ Tech Stack
 
-**Python | Prophet | Pandas | Streamlit | Time Series Forecasting**
+**Microsoft Fabric:** Lakehouse · Warehouse · Data Pipelines · Notebooks · Delta tables · Direct Lake · OneLake · Data Agent
 
-A machine learning forecasting solution designed to predict daily radiology procedure volumes.
+**Data Engineering:** PySpark · Apache Spark · Apache Airflow · ETL/ELT · Medallion architecture · Incremental loading · Dimensional modeling
 
-**Key concepts:**
+**BI & Reporting:** Power BI · DAX · Semantic & composite models · Row-level security · SSRS/RDL · Qlik Cloud · Excel
 
-* Data preprocessing
-* Time-series aggregation
-* Feature engineering
-* Weekly seasonality
-* Holiday effects
-* Outlier detection
-* Forecast evaluation
-* Interactive Streamlit dashboard
+**Languages & Databases:** Python · SQL · T-SQL · SQL Server · Oracle
 
----
+**Machine Learning:** XGBoost · Prophet · scikit-learn · Time-series forecasting · Classification · Anomaly detection · Pandas
 
-### 🩺 Diabetes Disease Prediction
-
-**Python | Pandas | Scikit-learn | Machine Learning**
-
-A supervised machine learning project for predicting diabetes using patient-related features.
-
-**Key concepts:**
-
-* Exploratory Data Analysis
-* Data preprocessing
-* Feature preparation
-* Multiple classification algorithms
-* Model evaluation
-* Performance comparison
-
----
-
-### 🏗️ End-to-End Procurement Data Platform
-
-**Microsoft Fabric | PySpark | SQL | Power BI | ETL/ELT | Data Analytics**
-
-An end-to-end procurement data platform designed to ingest, transform, validate, and analyze procurement data using modern data engineering and analytics technologies.
-
-**Key areas:**
-
-* Designed a **Bronze → Silver → Warehouse/Gold** data architecture
-* Built ETL/ELT pipelines using **Microsoft Fabric**
-* Developed data transformation and cleansing workflows using **PySpark**
-* Implemented SQL-based data processing and business logic
-* Built analytical datasets and reporting structures for Power BI
-* Developed **DAX measures** for procurement KPIs and business reporting
-* Implemented data quality, deduplication, and incremental processing logic
-* Added process logging and monitoring for pipeline execution
-* Implemented **Row-Level Security (RLS)**
-* Automated reporting workflows and email notifications
-
-**Technologies:** Microsoft Fabric, OneLake, Lakehouse, Data Warehouse, PySpark, SQL, Power BI, DAX, Python, ETL/ELT
-
-> 🔒 Portfolio version: implementation details and organizational data are intentionally sanitized to protect confidential information.
-
----
-
-### 📊 Data Analysis
-
-**Python | Pandas | NumPy | Visualization**
-
-A collection of data analysis work covering data cleaning, exploratory analysis, feature engineering, visualization, and extracting insights from datasets.
-
----
-
-### 🔌 API & Python Projects
-
-**Python | APIs | Data Processing**
-
-Python projects focused on working with APIs, data structures, functions, and practical programming concepts.
+**Cloud & Tools:** Azure · Google Cloud · Power Automate · Office Scripts · On-Premises Data Gateway · Git · Jira
 
 ---
 
 ## 🏆 Certifications
 
-### Microsoft
+* [Microsoft Certified: Fabric Data Engineer Associate (DP-700)](https://learn.microsoft.com/en-us/users/aamirali-9106/credentials/e2571ed6e08509a2), Aug 2025
+* [Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)](https://learn.microsoft.com/en-us/users/aamirali-9106/credentials/330a5b99e80d0d6c), Jun 2025
+* [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/users/aamirali-9106/credentials/44d2810d06bdc48f), Dec 2025
+* [Google Cloud Professional Data Engineer](https://www.credly.com/badges/22fd75f0-eea6-49e4-aef1-f9230783d090/public_url), Sep 2026
+* [Data Engineering, Karachi AI](https://drive.google.com/file/d/1sVWOdl1jIOi5ZaLz6olPDkLtb5Sa8kFY/view), May 2024
 
-* [**Microsoft Certified: Power BI Data Analyst Associate — PL-300**](https://learn.microsoft.com/en-us/users/aamirali-9106/credentials/44d2810d06bdc48f)
-* [**Microsoft Certified: Fabric Data Engineer Associate — DP-700**](https://learn.microsoft.com/en-us/users/aamirali-9106/credentials/e2571ed6e08509a2)
-* [**Microsoft Certified: Fabric Analytics Engineer Associate — DP-600**](https://learn.microsoft.com/en-us/users/aamirali-9106/credentials/330a5b99e80d0d6c)
+---
 
-### Google
+## 📄 Publication
 
-* **Google Cloud / Generative AI Leader**
+**Benchmarking Energy Efficiency of Supervised Machine Learning Models on Multi-Domain Classification Datasets**
+A. Ali, R. Qamar, R. Asif, S. Hina. *Information* (MDPI), 2026, 17(7), 652. [doi:10.3390/info17070652](https://doi.org/10.3390/info17070652)
 
-### Other Certifications
-
-* [**Generative AI Application Developer — PEC**](https://credsverse.com/credentials/594ba7a6-f397-4603-9bc6-5c02db40b062?preview=1)
-* [**Data Engineering — Karachi AI**](https://drive.google.com/file/d/1sVWOdl1jIOi5ZaLz6olPDkLtb5Sa8kFY/view)
-
+Benchmarks supervised ML models on predictive performance, energy use (Intel RAPL / pyRAPL), runtime and memory, providing a framework for resource-aware, sustainable machine learning.
 
 ---
 
 ## 🎓 Education
 
-**Master's in Data Science**
-NED University of Engineering and Technology (NEDUET)
-📍 Karachi, Pakistan | **CGPA: 3.87/4.00**
-Aug 2023 – Dec 2025
-
-**Bachelor's in Electrical Engineering**
-Usman Institute of Technology (UIT-NEDUET)
-📍 Karachi, Pakistan | **CGPA: 2.97/4.00**
-Sept 2016 – Nov 2020
-
+* **MS in Data Science**, NED University of Engineering & Technology, 2023–2025 · CGPA 3.87/4.00
+* **BE in Electrical Engineering**, Usman Institute of Technology (UIT-NEDUET), 2016–2020
 
 ---
 
-## 📌 Career Focus
+## 📫 Let's connect
 
-I am interested in opportunities across:
-
-**Data Analytics → Data Engineering → Data Science**
-
-with a particular interest in building scalable data solutions and applying machine learning to real-world problems.
-
----
-
-## 📫 Connect With Me
-
-📍 Karachi, Pakistan
-
-💼 LinkedIn: *Add your LinkedIn profile here*
-
-📧 Email: *Add your professional email here*
-
----
-
-⭐ Thanks for visiting my profile!
+I'm open to **Data Engineer, Analytics Engineer and Data Analyst** roles, especially work on Microsoft Fabric, Power BI and ML-driven analytics.
+📍 Karachi, Pakistan · [LinkedIn](https://www.linkedin.com/in/aamir-ali-4275a21a3/) · [aamirali.bali@gmail.com](mailto:aamirali.bali@gmail.com)
