@@ -74,6 +74,50 @@ I build data platforms, semantic models and forecasting solutions that replace m
 
 ---
 
+## 🤖 AI & Machine Learning Apps
+
+Python apps built with Streamlit and Gradio. Each repository includes tests and setup instructions.
+
+**Highlights**
+
+| Project | What it shows | Stack |
+|---|---|---|
+| ❤️ [**Heart Disease Prediction**](https://github.com/Aamirk4560/heart-disease-prediction) | Random forest on 918 patient records: ROC AUC 0.924 and 90.6% recall in 5-fold cross-validation | scikit-learn · Streamlit |
+| 📉 [**Customer Churn Prediction**](https://github.com/Aamirk4560/customer-churn-prediction) | Logistic regression on 7,043 telecom customers: ROC AUC 0.845 in 5-fold cross-validation | scikit-learn · Streamlit |
+| 🐾 [**Animal Classifier**](https://github.com/Aamirk4560/animal-classifier) | ResNet50 features with nearest-neighbour search: 78.6% leave-one-out accuracy across 90 classes | ResNet50 · k-NN · Streamlit |
+| 📄 [**PDF Question Answering**](https://github.com/Aamirk4560/pdf-question-answering-rag) | Retrieval-augmented generation (RAG) built directly on FAISS, with page references and the source text for each answer | FAISS · Groq · Streamlit |
+
+**Document assistants (RAG)**
+
+* [Auto Buddy](https://github.com/Aamirk4560/auto-buddy-rag): answers car questions from the car's own manual
+* [Drive Document Chatbot](https://github.com/Aamirk4560/drive-document-chatbot): chat with PDFs shared on Google Drive
+* [Environmental Impact Assistant](https://github.com/Aamirk4560/environmental-impact-rag): drafts an impact assessment from similar past projects
+
+**Language and speech**
+
+* [Voice-to-Voice Chatbot](https://github.com/Aamirk4560/voice-to-voice-chatbot): spoken questions and answers with Whisper and text-to-speech
+* [Language Translation App](https://github.com/Aamirk4560/language-translation-app): 10 languages with open-source models that run locally
+
+**Data analysis with AI suggestions**
+
+* [Crop Yield Prediction](https://github.com/Aamirk4560/crop-yield-prediction): yield predictions from field conditions
+* [Employee Performance Insights](https://github.com/Aamirk4560/employee-performance-insights): compares employees with their department average
+* [Traffic Optimizer](https://github.com/Aamirk4560/traffic-optimizer): finds when a junction is congested
+* [Water Management](https://github.com/Aamirk4560/water-management): analyses water meter readings and the supply network
+
+<details>
+<summary><b>Tools and calculators</b></summary>
+
+* [Image Enhancer](https://github.com/Aamirk4560/image-enhancer): photo filters and text in the browser
+* [Wind Profile Analyzer](https://github.com/Aamirk4560/wind-profile-analyzer): plots wind speed against height
+* [Currency Converter](https://github.com/Aamirk4560/currency-converter): converts currencies with ExchangeRate-API
+* [Torque and Horsepower Calculator](https://github.com/Aamirk4560/torque-horsepower-calculator): converts between torque and power at a given engine speed
+* [Temperature Converter](https://github.com/Aamirk4560/temperature-converter): Celsius, Fahrenheit and Kelvin
+
+</details>
+
+---
+
 ## 🛠️ Tech Stack
 
 **Microsoft Fabric:** Lakehouse · Warehouse · Data Pipelines · Notebooks · Delta tables · Direct Lake · OneLake · Data Agent
@@ -85,6 +129,8 @@ I build data platforms, semantic models and forecasting solutions that replace m
 **Languages & Databases:** Python · SQL · T-SQL · SQL Server · Oracle
 
 **Machine Learning:** XGBoost · Prophet · scikit-learn · Time-series forecasting · Classification · Anomaly detection · Pandas
+
+**AI Apps:** RAG · LangChain · FAISS · Hugging Face models · Streamlit · Gradio
 
 **Cloud & Tools:** Azure · Google Cloud · Google Apps Script · Power Automate · Office Scripts · On-Premises Data Gateway · Git · Jira
 
